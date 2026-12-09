@@ -1,0 +1,6 @@
+{
+  "name": "StudentCRUD — Flutter, PHP & MySQL API Workbench",
+  "description": "Full-stack Student Management CRUD application with live REST API endpoints, interactive mobile preview, Quicktype Dart model generator, and PHP/MySQL source deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
